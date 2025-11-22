@@ -1,0 +1,129 @@
+.kb-root-container {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  background-color: #faf7f5;
+  height: 100dvh;
+  min-width: 260px;
+  max-width: 100%;
+  padding: 12px;
+  overflow-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  .kb-root-container::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.kb-header-badge {
+  width: 24px;
+  height: 24px;
+  border-radius: 8px;
+  background-color: #3bb2f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1px;
+  text-align: center;
+  span {
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+    font-weight: Semibold;
+  }
+}
+
+.kb-header-container {
+  padding: 12px 0;
+}
+
+.kb-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  color: #1a1a1a;
+}
+
+.kb-sidebar-content {
+  margin: 16px 0;
+}
+
+.kb-sidebar-link {
+  display: block;
+  width: 100%;
+  height: 36px;
+  opacity: 1;
+
+  background-color: #faf7f5;
+  color: #3d3b39;
+
+  border-radius: 8px;
+  padding: 8px;
+
+  box-sizing: border-box;
+  text-decoration: none;
+  position: relative;
+
+  transition: all 5m ease-in-out;
+
+  a {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+  }
+  &:not(:last-of-type) {
+    margin-bottom: 2px;
+  }
+}
+
+.kb-sidebar-link.kb-sidebar-link-active {
+  width: 100%;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  transition: background-color 256ms ease, color 256ms ease,
+    box-shadow 256ms ease, border 256ms ease;
+  box-sizing: border-box;
+  opacity: 1;
+
+  padding: 8px;
+  border-radius: 8px;
+
+  background-color: #ffffff;
+  box-shadow: 0px 1px 0px 0px #0000000d;
+
+  border-style: solid;
+  border-color: #e0dcd9;
+
+  border-width: 1px 1px 2px 1px;
+  color: #131111;
+}
+
+.kb-badge-container {
+  width: 24px;
+  height: 20px;
+
+  border: 1px solid #f9b4b4;
+
+  gap: 10px;
+
+  opacity: 1;
+
+  border-radius: 9999px;
+
+  background: #ef4444;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+
+  justify-content: center;
+  box-shadow: 0px 1px 0px 0px rgba(0, 0, 0, 0.1),
+    0px 2px 0px 0px rgba(255, 255, 255, 0.05) inset;
+}
+
+.kb-footer {
+  margin-bottom: 8px;
+}

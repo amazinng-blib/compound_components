@@ -1,0 +1,129 @@
+.kb-header-name-icon-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  div:nth-child(2) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+  }
+}
+
+.kb-content-container {
+  height: 794px;
+}
+
+.kb-header-outer-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 48px;
+}
+
+.kb-link-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.kb-sidebar-link-inner-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.kb-product-links-title {
+  border-radius: 6px;
+  opacity: 1;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0px;
+  color: #716d6a;
+  margin-top: 16px;
+  padding-left: 8px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+.kb-credit-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  .kb-email-credit {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+}
+
+.kb-free-credit {
+  display: block;
+  margin-bottom: 12px;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+  color: #716d6a;
+}
+
+.kb-button-container {
+  margin-bottom: 16px;
+}
+
+.kb-broken-line {
+  height: 0;
+  border: 1px dashed #e0dcd9;
+  margin-bottom: 16px;
+}
+
+.kb-feedback-doc-icon-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.kb-feedback-docs-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.kb-dot {
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background-color: #716d6a;
+}
+.kb-feedback,
+.kb-doc {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #716d6a;
+}
+
+.kb-dot {
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background-color: #716d6a;
+}
+
+.kb-email-credit,
+.kb-remaining-credit,
+.kb-credit-left {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  color: #3d3b39;
+}
+
+.kb-credit-left {
+  color: #716d6a;
+}
