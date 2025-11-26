@@ -1,6 +1,7 @@
 import React from 'react';
 import { Tabs } from './components/tabs/Tabs';
 import SidebarView from './components/sidebar2/Sidebar.view';
+import { Select } from './components/sidebar2/Select';
 
 function App() {
   return (
@@ -22,7 +23,16 @@ function App() {
         </Tabs.Content>
       </Tabs> */}
 
-      <SidebarView />
+      {/* <SidebarView /> */}
+
+      <Select.Root>
+        <Select.Trigger>Select an option</Select.Trigger>
+        <Select.Content>
+          <Select.Option value="option1">Option 1</Select.Option>
+          <Select.Option value="option2">Option 2</Select.Option>
+          <Select.Option value="option3">Option 3</Select.Option>
+        </Select.Content>
+      </Select.Root>
     </>
   );
 }
